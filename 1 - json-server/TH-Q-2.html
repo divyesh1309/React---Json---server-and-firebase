@@ -1,0 +1,40 @@
+<!-- 
+ 
+Q 2.  What is Json-Server? How we use in React ?
+
+Ans :-
+
+-> JSON Server is a simple and quick way to set up a RESTful API using a JSON file as the database. It allows developers to create a full fake REST API with minimal effort, making it ideal for prototyping and testing front-end applications.
+
+-> It uses a simple db.json file to store data and automatically provides CRUD (Create, Read, Update, Delete) operations using RESTful routes.
+
+
+
+===> How to use JSON Server in React :-
+
+1) install JSON Server globally using npm:
+   ```
+   npm install -g json-server 
+   
+   for local project use :
+    npm install json-server --save
+   ```
+
+
+
+2) Create a `db.json` file in your project directory with some sample data:
+   ```json
+   {
+    "users": [
+        {"id": 1, "name": "divyesh", "age": 19 , "city": "Rajkot"},
+        {"id": 2, "name": "raj", "age": 25 , "city": "surat"},
+    ]
+   }
+   ```
+
+3) Start the JSON Server by running the following command in your terminal:
+   ```
+    npm run json-server --watch db.json --port 5000
+    ```
+    This will start the server at `http://localhost:5000`.
+-->

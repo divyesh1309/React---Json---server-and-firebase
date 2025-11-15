@@ -1,0 +1,22 @@
+<!-- 
+ 
+Q 1. What is the Context API in React? How is it used to manage global state acrossmultiple components?
+
+
+Ans :- 
+
+-> The Context API in React is a built-in feature that allows developers to create global variables that can be passed around a React application. It is designed to share data that can be considered "global" for a tree of React components, such as user authentication status, theme settings, or language preferences.
+
+-> To use the Context API, you typically follow these steps :-
+
+1. Create a Context :- You can create a context using the React.createContext() method. This method returns a Context object that contains a Provider and a Consumer component.
+
+2. Provide the Context :- Wrap the components that need access to the global state with the Context.Provider component. You can pass the global state as a value prop to the Provider.
+
+3. Consume the Context :- Inside any component that needs access to the global state, you can use the Context.Consumer component or the useContext hook (for functional components) to access the context value.
+
+- The Context API helps avoid prop drilling and simplifies state management in medium-sized applications.
+
+
+
+-->

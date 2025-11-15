@@ -1,0 +1,17 @@
+<!-- 
+ 
+Q 2. Explain how createContext()and useContext()are used in React forsharing state.
+
+Ans :-
+
+-> In React, createContext() and useContext() are used together to share state across components without the need for prop drilling.
+
+How they work :-
+
+1. createContext() :- This function is used to create a Context object. It returns an object with two components: a Provider and a Consumer. The Provider component is used to wrap the part of the component tree that needs access to the shared state, while the Consumer component (or useContext hook) is used to access the shared state within those components.
+
+2. useContext() :- This is a React hook that allows functional components to access the context value directly. Instead of using the Consumer component, you can call useContext() with the Context object created by createContext() to get the current context value.
+
+
+
+-->

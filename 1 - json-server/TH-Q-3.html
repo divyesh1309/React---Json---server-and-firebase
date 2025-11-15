@@ -1,0 +1,52 @@
+<!-- 
+ 
+Q 3. How do you fetch data from a Json-server API in React? Explain the role of fetch() or axios()in making API requests.
+
+Ans :- 
+→ To fetch data from a JSON-server API in React, you can use either the built-in fetch() function or the axios library.
+
+Both methods allow you to make HTTP requests to the API endpoints provided by the JSON-server.
+In React, these calls are usually made inside the useEffect() hook, and the data is stored using useState().
+
+=> Explanation of fetch() and axios() :-
+
+1) Using fetch() :
+
+-> The fetch() function is a built-in JavaScript function that allows you to make network requests. It returns a Promise that resolves to the response of the request.
+
+Example using fetch() in React :
+
+```javascript
+
+useEffect(() => {
+  fetch("http://localhost:5000/users")
+    .then((res) => res.json())
+    .then((data) => setUsers(data))
+    .catch((err) => console.error(err));
+}, []);
+
+```
+
+
+
+2) Using axios() :
+
+-> axios is a popular third-party library for making HTTP requests.
+-> It provides a simple API for sending asynchronous requests and automatically converts the response to JSON..
+
+Example using axios() in React :
+
+```javascript
+
+import axios from "axios";
+
+useEffect(() => {
+  axios.get("http://localhost:5000/users")
+    .then((res) => setUsers(res.data))
+    .catch((err) => console.error(err));
+}, []);
+
+```
+
+-> Both fetch() and axios() are used to communicate with APIs. The main difference is that fetch() is built-in, while axios offers easier syntax and automatic JSON handling.
+-->
